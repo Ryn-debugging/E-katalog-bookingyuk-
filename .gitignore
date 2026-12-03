@@ -1,0 +1,29 @@
+# File rahasia & variabel lingkungan (JANGAN pernah di-commit ke GitHub publik)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+
+# Konfigurasi Editor / IDE lokal
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Log, cadangan sementara & dependensi lokal
+*.log
+*.bak
+*.tmp
+node_modules/
+dist/

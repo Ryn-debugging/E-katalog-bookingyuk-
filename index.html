@@ -3,12 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval' https://cdn.tailwindcss.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>E-Catalog Resmi BookingYukk! 2026 — Sistem Reservasi UMKM</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
@@ -26,10 +28,10 @@
       </div>
       <div class="flex items-center gap-4">
         <span class="hidden md:inline">Kec. Cisaat, Kab. Sukabumi</span>
-        <a href="https://instagram.com/booking.yukk" target="_blank" class="hover:text-white transition flex items-center gap-1">
+        <a href="https://instagram.com/booking.yukk" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-1">
           <i data-lucide="instagram" class="w-3.5 h-3.5 text-pink-400"></i> @booking.yukk
         </a>
-        <a href="https://wa.me/6285793830821" target="_blank" class="text-emerald-400 hover:text-emerald-300 font-semibold flex items-center gap-1">
+        <a href="https://wa.me/6285793830821" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-semibold flex items-center gap-1">
           <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> +62 857-9383-0821
         </a>
       </div>
@@ -58,7 +60,7 @@
       </nav>
 
       <div class="flex items-center gap-2.5">
-        <a href="https://marciltni.github.io/SistemBooking/" target="_blank" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold px-3.5 py-2 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 transition">
+        <a href="https://marciltni.github.io/SistemBooking/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold px-3.5 py-2 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 transition">
           <i data-lucide="external-link" class="w-3.5 h-3.5 text-blue-600"></i> Web B2C
         </a>
         <a href="#sec-05" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold px-4 py-2 rounded-lg bg-blue-600 text-white hover:bg-blue-700 shadow-sm shadow-blue-600/20 transition">
@@ -111,7 +113,7 @@
               <div class="flex flex-col sm:flex-row sm:justify-between gap-1 border-b border-white/10 pb-2.5">
                 <dt class="text-slate-400">Web Aplikasi (B2C)</dt>
                 <dd class="text-right">
-                  <a href="https://marciltni.github.io/SistemBooking/" target="_blank" class="text-cyan-300 hover:underline font-semibold inline-flex items-center gap-1">
+                  <a href="https://marciltni.github.io/SistemBooking/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:underline font-semibold inline-flex items-center gap-1">
                     marciltni.github.io/SistemBooking <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
                   </a>
                 </dd>
@@ -119,7 +121,7 @@
               <div class="flex flex-col sm:flex-row sm:justify-between gap-1 border-b border-white/10 pb-2.5">
                 <dt class="text-slate-400">Web Portal Mitra (B2B)</dt>
                 <dd class="text-right">
-                  <a href="https://ryn-debugging.github.io/Booking-Yukk-/" target="_blank" class="text-cyan-300 hover:underline font-semibold inline-flex items-center gap-1">
+                  <a href="https://ryn-debugging.github.io/Booking-Yukk-/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:underline font-semibold inline-flex items-center gap-1">
                     ryn-debugging.github.io/Booking-Yukk- <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
                   </a>
                 </dd>
@@ -127,7 +129,7 @@
               <div class="flex flex-col sm:flex-row sm:justify-between gap-1 border-b border-white/10 pb-2.5">
                 <dt class="text-slate-400">WhatsApp Order</dt>
                 <dd class="text-right">
-                  <a href="https://wa.me/6285793830821" target="_blank" class="text-emerald-300 hover:underline font-bold">
+                  <a href="https://wa.me/6285793830821" target="_blank" rel="noopener noreferrer" class="text-emerald-300 hover:underline font-bold">
                     +62 857-9383-0821
                   </a>
                 </dd>
@@ -195,7 +197,7 @@
             </ul>
           </div>
           <div class="mt-6 pt-4 border-t border-slate-100 flex gap-2">
-            <button onclick="selectPackage('BY-SYS-01')" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-blue-600 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+            <button type="button" data-select-package="BY-SYS-01" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-blue-600 text-white font-bold text-sm transition flex items-center justify-center gap-2">
               <i data-lucide="shopping-cart" class="w-4 h-4"></i> Pesan SKU
             </button>
           </div>
@@ -225,7 +227,7 @@
             </ul>
           </div>
           <div class="mt-6 pt-4 border-t border-white/15">
-            <button onclick="selectPackage('BY-PROMO-50')" class="w-full py-2.5 px-4 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 font-extrabold text-sm transition flex items-center justify-center gap-2 shadow-md">
+            <button type="button" data-select-package="BY-PROMO-50" class="w-full py-2.5 px-4 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 font-extrabold text-sm transition flex items-center justify-center gap-2 shadow-md">
               <i data-lucide="zap" class="w-4 h-4"></i> Klaim Promo Early Adopter
             </button>
           </div>
@@ -252,7 +254,7 @@
             </ul>
           </div>
           <div class="mt-6 pt-4 border-t border-slate-100">
-            <button onclick="selectPackage('BY-SYS-02')" class="w-full py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+            <button type="button" data-select-package="BY-SYS-02" class="w-full py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition flex items-center justify-center gap-2">
               <i data-lucide="shopping-cart" class="w-4 h-4"></i> Pesan SKU
             </button>
           </div>
@@ -335,7 +337,7 @@
               Display QR Code akrilik meja kasir &amp; stiker pintu kaca. Pelanggan cukup scan untuk membuka menu toko tanpa antre.
             </p>
           </div>
-          <button onclick="toggleAddonAndScroll('BY-KIT-01')" class="mt-5 w-full py-2.5 px-4 rounded-xl border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white font-bold text-sm transition flex items-center justify-center gap-1.5">
+          <button type="button" data-toggle-addon="BY-KIT-01" class="mt-5 w-full py-2.5 px-4 rounded-xl border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white font-bold text-sm transition flex items-center justify-center gap-1.5">
             <i data-lucide="plus-circle" class="w-4 h-4"></i> + Tambah ke Order
           </button>
         </div>
@@ -355,7 +357,7 @@
               Pengiriman pesan WA otomatis berisi Kode Booking, rincian layanan, dan pengingat jadwal kunjungan pelanggan.
             </p>
           </div>
-          <button onclick="toggleAddonAndScroll('BY-API-02')" class="mt-5 w-full py-2.5 px-4 rounded-xl border-2 border-emerald-600 text-emerald-600 hover:bg-emerald-600 hover:text-white font-bold text-sm transition flex items-center justify-center gap-1.5">
+          <button type="button" data-toggle-addon="BY-API-02" class="mt-5 w-full py-2.5 px-4 rounded-xl border-2 border-emerald-600 text-emerald-600 hover:bg-emerald-600 hover:text-white font-bold text-sm transition flex items-center justify-center gap-1.5">
             <i data-lucide="plus-circle" class="w-4 h-4"></i> + Tambah ke Order
           </button>
         </div>
@@ -375,7 +377,7 @@
               Integrasi pembayaran uang muka via QRIS, Dana, dan OVO untuk mencegah pembatalan mendadak (no-show).
             </p>
           </div>
-          <button onclick="toggleAddonAndScroll('BY-PAY-03')" class="mt-5 w-full py-2.5 px-4 rounded-xl border-2 border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white font-bold text-sm transition flex items-center justify-center gap-1.5">
+          <button type="button" data-toggle-addon="BY-PAY-03" class="mt-5 w-full py-2.5 px-4 rounded-xl border-2 border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white font-bold text-sm transition flex items-center justify-center gap-1.5">
             <i data-lucide="check-circle-2" class="w-4 h-4"></i> + Aktifkan Modul
           </button>
         </div>
@@ -395,7 +397,7 @@
               Brosur full-color berisi daftar menu &amp; harga layanan toko Anda disertai panduan cara booking online.
             </p>
           </div>
-          <button onclick="toggleAddonAndScroll('BY-MKT-04')" class="mt-5 w-full py-2.5 px-4 rounded-xl border-2 border-amber-500 text-amber-700 hover:bg-amber-500 hover:text-white font-bold text-sm transition flex items-center justify-center gap-1.5">
+          <button type="button" data-toggle-addon="BY-MKT-04" class="mt-5 w-full py-2.5 px-4 rounded-xl border-2 border-amber-500 text-amber-700 hover:bg-amber-500 hover:text-white font-bold text-sm transition flex items-center justify-center gap-1.5">
             <i data-lucide="plus-circle" class="w-4 h-4"></i> + Tambah (5 Lembar)
           </button>
         </div>
@@ -415,7 +417,7 @@
               </p>
             </div>
             <div class="shrink-0">
-              <button onclick="toggleAddonAndScroll('BY-MKT-05')" class="w-full md:w-auto py-3 px-6 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm">
+              <button type="button" data-toggle-addon="BY-MKT-05" class="w-full md:w-auto py-3 px-6 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm">
                 <i data-lucide="plus-circle" class="w-4 h-4"></i> + Tambah Standing X-Banner
               </button>
             </div>
@@ -440,34 +442,34 @@
         <!-- Search Box -->
         <div class="relative w-full lg:w-72">
           <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
-          <input type="text" id="serviceSearch" onkeyup="filterServices()" placeholder="Cari layanan / kode SKU..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <input type="text" id="serviceSearch" maxlength="60" autocomplete="off" placeholder="Cari layanan / kode SKU..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
         </div>
       </div>
 
       <!-- Category Filter Tabs -->
       <div class="flex flex-wrap gap-2" id="categoryTabs">
-        <button onclick="setServiceFilter('ALL', this)" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 text-white shadow-sm transition">
+        <button type="button" data-filter="ALL" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 text-white shadow-sm transition">
           Semua Layanan (18)
         </button>
-        <button onclick="setServiceFilter('SEKTOR_A', this)" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
+        <button type="button" data-filter="SEKTOR_A" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
           A. Barbershop &amp; Salon (10)
         </button>
-        <button onclick="setServiceFilter('SEKTOR_B', this)" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
+        <button type="button" data-filter="SEKTOR_B" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
           B. Refleksi, Laundry &amp; Olahraga (8)
         </button>
-        <button onclick="setServiceFilter('Barbershop', this)" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
+        <button type="button" data-filter="Barbershop" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
           Barbershop / Pangkas
         </button>
-        <button onclick="setServiceFilter('Salon', this)" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
+        <button type="button" data-filter="Salon" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
           Salon &amp; Kecantikan
         </button>
-        <button onclick="setServiceFilter('Refleksi', this)" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
+        <button type="button" data-filter="Refleksi" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
           Refleksi &amp; Pijat
         </button>
-        <button onclick="setServiceFilter('Laundry', this)" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
+        <button type="button" data-filter="Laundry" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
           Laundry &amp; Sepatu
         </button>
-        <button onclick="setServiceFilter('Olahraga', this)" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
+        <button type="button" data-filter="Olahraga" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">
           Lapangan Olahraga
         </button>
       </div>
@@ -518,7 +520,7 @@
               Formulir reservasi cepat 3-langkah (Pilih Layanan &amp; Jam, Isi Nama &amp; Nomor WA, Terbit Kode Booking Unik).
             </p>
           </div>
-          <button onclick="openBookingModal('BRB-01')" class="mt-6 inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 rounded-xl bg-blue-50 hover:bg-blue-600 text-blue-700 hover:text-white font-bold text-xs transition">
+          <button type="button" data-open-booking="BRB-01" class="mt-6 inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 rounded-xl bg-blue-50 hover:bg-blue-600 text-blue-700 hover:text-white font-bold text-xs transition">
             Uji Booking / Demo <i data-lucide="play-circle" class="w-3.5 h-3.5"></i>
           </button>
         </div>
@@ -535,7 +537,7 @@
               Panel khusus pemilik usaha untuk mengatur jadwal, menambah daftar menu &amp; harga, serta konfirmasi sekali klik ke WA pelanggan.
             </p>
           </div>
-          <a href="https://marciltni.github.io/SistemBooking/" target="_blank" class="mt-6 inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-indigo-600 text-slate-800 hover:text-white font-bold text-xs transition">
+          <a href="https://marciltni.github.io/SistemBooking/" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-indigo-600 text-slate-800 hover:text-white font-bold text-xs transition">
             Login Mitra <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
           </a>
         </div>
@@ -552,7 +554,7 @@
               Pusat verifikasi mitra baru, aktivasi masa langganan bulanan, dan pemantauan stabilitas server cloud multi-tenant.
             </p>
           </div>
-          <a href="https://ryn-debugging.github.io/Booking-Yukk-/" target="_blank" class="mt-6 inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-emerald-600 text-slate-800 hover:text-white font-bold text-xs transition">
+          <a href="https://ryn-debugging.github.io/Booking-Yukk-/" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-emerald-600 text-slate-800 hover:text-white font-bold text-xs transition">
             Panel Admin <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
           </a>
         </div>
@@ -572,43 +574,43 @@
           </p>
         </div>
 
-        <form id="partnerOrderForm" onsubmit="submitPartnerOrder(event)" class="p-6 sm:p-10 grid lg:grid-cols-12 gap-8">
+        <form id="partnerOrderForm" class="p-6 sm:p-10 grid lg:grid-cols-12 gap-8">
           <!-- Left Form Inputs -->
           <div class="lg:col-span-7 space-y-6">
             <div>
-              <label class="block text-sm font-bold text-slate-800 mb-1.5">Nama Toko / Usaha UMKM <span class="text-red-500">*</span></label>
-              <input type="text" id="storeName" required placeholder="Contoh: Sultan Barbershop Cisaat" oninput="updateOrderSummary()" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+              <label for="storeName" class="block text-sm font-bold text-slate-800 mb-1.5">Nama Toko / Usaha UMKM <span class="text-red-500">*</span></label>
+              <input type="text" id="storeName" required maxlength="100" autocomplete="organization" placeholder="Contoh: Sultan Barbershop Cisaat" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
             </div>
 
             <div>
               <label class="block text-sm font-bold text-slate-800 mb-2">Kategori Sektor Usaha <span class="text-red-500">*</span></label>
               <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5" id="sectorRadios">
                 <label class="cursor-pointer">
-                  <input type="radio" name="sector" value="Barbershop / Pangkas" checked onchange="updateOrderSummary()" class="peer sr-only">
+                  <input type="radio" name="sector" value="Barbershop / Pangkas" checked class="peer sr-only">
                   <div class="px-3 py-2.5 rounded-xl border border-slate-200 text-xs font-bold text-slate-600 peer-checked:border-blue-600 peer-checked:bg-blue-50 peer-checked:text-blue-700 text-center transition">
                     Barbershop / Pangkas
                   </div>
                 </label>
                 <label class="cursor-pointer">
-                  <input type="radio" name="sector" value="Salon & Kecantikan" onchange="updateOrderSummary()" class="peer sr-only">
+                  <input type="radio" name="sector" value="Salon & Kecantikan" class="peer sr-only">
                   <div class="px-3 py-2.5 rounded-xl border border-slate-200 text-xs font-bold text-slate-600 peer-checked:border-blue-600 peer-checked:bg-blue-50 peer-checked:text-blue-700 text-center transition">
                     Salon &amp; Kecantikan
                   </div>
                 </label>
                 <label class="cursor-pointer">
-                  <input type="radio" name="sector" value="Refleksi & Pijat" onchange="updateOrderSummary()" class="peer sr-only">
+                  <input type="radio" name="sector" value="Refleksi & Pijat" class="peer sr-only">
                   <div class="px-3 py-2.5 rounded-xl border border-slate-200 text-xs font-bold text-slate-600 peer-checked:border-blue-600 peer-checked:bg-blue-50 peer-checked:text-blue-700 text-center transition">
                     Refleksi &amp; Pijat
                   </div>
                 </label>
                 <label class="cursor-pointer">
-                  <input type="radio" name="sector" value="Laundry & Sepatu" onchange="updateOrderSummary()" class="peer sr-only">
+                  <input type="radio" name="sector" value="Laundry & Sepatu" class="peer sr-only">
                   <div class="px-3 py-2.5 rounded-xl border border-slate-200 text-xs font-bold text-slate-600 peer-checked:border-blue-600 peer-checked:bg-blue-50 peer-checked:text-blue-700 text-center transition">
                     Laundry &amp; Sepatu
                   </div>
                 </label>
                 <label class="cursor-pointer">
-                  <input type="radio" name="sector" value="Lapangan Olahraga" onchange="updateOrderSummary()" class="peer sr-only">
+                  <input type="radio" name="sector" value="Lapangan Olahraga" class="peer sr-only">
                   <div class="px-3 py-2.5 rounded-xl border border-slate-200 text-xs font-bold text-slate-600 peer-checked:border-blue-600 peer-checked:bg-blue-50 peer-checked:text-blue-700 text-center transition">
                     Lapangan Olahraga
                   </div>
@@ -618,18 +620,18 @@
 
             <div class="grid sm:grid-cols-2 gap-4">
               <div>
-                <label class="block text-sm font-bold text-slate-800 mb-1.5">Nama Pemilik <span class="text-red-500">*</span></label>
-                <input type="text" id="ownerName" required placeholder="Nama lengkap pemilik" oninput="updateOrderSummary()" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+                <label for="ownerName" class="block text-sm font-bold text-slate-800 mb-1.5">Nama Pemilik <span class="text-red-500">*</span></label>
+                <input type="text" id="ownerName" required maxlength="80" autocomplete="name" placeholder="Nama lengkap pemilik" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
               </div>
               <div>
-                <label class="block text-sm font-bold text-slate-800 mb-1.5">Nomor WhatsApp Aktif <span class="text-red-500">*</span></label>
-                <input type="tel" id="ownerWa" required placeholder="08xxxxxxxxxx" oninput="updateOrderSummary()" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+                <label for="ownerWa" class="block text-sm font-bold text-slate-800 mb-1.5">Nomor WhatsApp Aktif <span class="text-red-500">*</span></label>
+                <input type="tel" id="ownerWa" required maxlength="20" inputmode="tel" autocomplete="tel" pattern="^(?:\+?62|0)8[1-9][0-9]{6,11}$" title="Masukkan nomor WhatsApp aktif diawali 08 atau +628" placeholder="08xxxxxxxxxx" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
               </div>
             </div>
 
             <div>
-              <label class="block text-sm font-bold text-slate-800 mb-1.5">Alamat Ruko / Lokasi Usaha <span class="text-red-500">*</span></label>
-              <textarea id="storeAddress" rows="2" required placeholder="Alamat lengkap lokasi usaha untuk pengantaran Stand QR Code Akrilik..." oninput="updateOrderSummary()" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+              <label for="storeAddress" class="block text-sm font-bold text-slate-800 mb-1.5">Alamat Ruko / Lokasi Usaha <span class="text-red-500">*</span></label>
+              <textarea id="storeAddress" rows="2" required maxlength="250" autocomplete="street-address" placeholder="Alamat lengkap lokasi usaha untuk pengantaran Stand QR Code Akrilik..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
             </div>
 
             <!-- Pilihan Paket Sistem -->
@@ -637,7 +639,7 @@
               <label class="block text-sm font-bold text-slate-800 mb-2">Pilihan Paket Sistem (Pilih 1)</label>
               <div class="grid sm:grid-cols-3 gap-3">
                 <label class="cursor-pointer">
-                  <input type="radio" name="sysPackage" value="BY-PROMO-50" data-name="Early Adopter (GRATIS Bln 1)" data-price="0" checked onchange="updateOrderSummary()" class="peer sr-only">
+                  <input type="radio" name="sysPackage" value="BY-PROMO-50" checked class="peer sr-only">
                   <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-blue-600 peer-checked:bg-blue-50/70 transition h-full">
                     <span class="font-mono text-[11px] font-bold text-blue-600 block">BY-PROMO-50</span>
                     <span class="font-extrabold text-sm text-slate-900 block mt-0.5">Early Adopter</span>
@@ -646,7 +648,7 @@
                 </label>
 
                 <label class="cursor-pointer">
-                  <input type="radio" name="sysPackage" value="BY-SYS-01" data-name="Starter (Rp30rb/bln)" data-price="30000" onchange="updateOrderSummary()" class="peer sr-only">
+                  <input type="radio" name="sysPackage" value="BY-SYS-01" class="peer sr-only">
                   <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-blue-600 peer-checked:bg-blue-50/70 transition h-full">
                     <span class="font-mono text-[11px] font-bold text-slate-500 block">BY-SYS-01</span>
                     <span class="font-extrabold text-sm text-slate-900 block mt-0.5">Paket Starter</span>
@@ -655,7 +657,7 @@
                 </label>
 
                 <label class="cursor-pointer">
-                  <input type="radio" name="sysPackage" value="BY-SYS-02" data-name="Pro Bisnis (Rp50rb/bln)" data-price="50000" onchange="updateOrderSummary()" class="peer sr-only">
+                  <input type="radio" name="sysPackage" value="BY-SYS-02" class="peer sr-only">
                   <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-blue-600 peer-checked:bg-blue-50/70 transition h-full">
                     <span class="font-mono text-[11px] font-bold text-indigo-600 block">BY-SYS-02</span>
                     <span class="font-extrabold text-sm text-slate-900 block mt-0.5">Paket Pro Bisnis</span>
@@ -671,7 +673,7 @@
               <div class="space-y-2.5">
                 <label class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
                   <div class="flex items-center gap-3">
-                    <input type="checkbox" id="addon-BY-KIT-01" value="BY-KIT-01" data-name="QR Akrilik Meja + Stiker" data-price="5000" checked onchange="updateOrderSummary()" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    <input type="checkbox" id="addon-BY-KIT-01" value="BY-KIT-01" checked class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
                     <div>
                       <span class="font-mono text-xs font-bold text-blue-600">[BY-KIT-01]</span>
                       <span class="font-bold text-sm text-slate-800 ml-1">Stand QR Code Akrilik Meja Kasir + Stiker</span>
@@ -682,7 +684,7 @@
 
                 <label class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
                   <div class="flex items-center gap-3">
-                    <input type="checkbox" id="addon-BY-API-02" value="BY-API-02" data-name="WA Gateway Notifikasi" data-price="2000" checked onchange="updateOrderSummary()" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    <input type="checkbox" id="addon-BY-API-02" value="BY-API-02" checked class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
                     <div>
                       <span class="font-mono text-xs font-bold text-emerald-600">[BY-API-02]</span>
                       <span class="font-bold text-sm text-slate-800 ml-1">Modul WhatsApp Gateway Notifikasi Otomatis</span>
@@ -693,7 +695,7 @@
 
                 <label class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
                   <div class="flex items-center gap-3">
-                    <input type="checkbox" id="addon-BY-PAY-03" value="BY-PAY-03" data-name="DP Online QRIS" data-price="0" onchange="updateOrderSummary()" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    <input type="checkbox" id="addon-BY-PAY-03" value="BY-PAY-03" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
                     <div>
                       <span class="font-mono text-xs font-bold text-purple-600">[BY-PAY-03]</span>
                       <span class="font-bold text-sm text-slate-800 ml-1">Modul Pembayaran DP / Panjar Online (QRIS)</span>
@@ -704,7 +706,7 @@
 
                 <label class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
                   <div class="flex items-center gap-3">
-                    <input type="checkbox" id="addon-BY-MKT-04" value="BY-MKT-04" data-name="Cetak Brosur 5 Lbr" data-price="10000" onchange="updateOrderSummary()" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    <input type="checkbox" id="addon-BY-MKT-04" value="BY-MKT-04" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
                     <div>
                       <span class="font-mono text-xs font-bold text-amber-600">[BY-MKT-04]</span>
                       <span class="font-bold text-sm text-slate-800 ml-1">Cetak Brosur Katalog Toko (Paket 5 Lembar @Rp2rb)</span>
@@ -715,7 +717,7 @@
 
                 <label class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
                   <div class="flex items-center gap-3">
-                    <input type="checkbox" id="addon-BY-MKT-05" value="BY-MKT-05" data-name="Standing X-Banner 60x160" data-price="30000" onchange="updateOrderSummary()" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    <input type="checkbox" id="addon-BY-MKT-05" value="BY-MKT-05" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
                     <div>
                       <span class="font-mono text-xs font-bold text-indigo-600">[BY-MKT-05]</span>
                       <span class="font-bold text-sm text-slate-800 ml-1">Standing X-Banner Promosi (60×160 cm)</span>
@@ -783,9 +785,9 @@
         </div>
       </div>
       <div class="flex flex-wrap items-center gap-4">
-        <a href="https://marciltni.github.io/SistemBooking/" target="_blank" class="hover:text-white transition">SistemBooking (B2C)</a>
-        <a href="https://ryn-debugging.github.io/Booking-Yukk-/" target="_blank" class="hover:text-white transition">Portal Mitra (B2B)</a>
-        <a href="https://wa.me/6285793830821" target="_blank" class="text-emerald-400 hover:text-emerald-300 font-semibold">WA: +62 857-9383-0821</a>
+        <a href="https://marciltni.github.io/SistemBooking/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">SistemBooking (B2C)</a>
+        <a href="https://ryn-debugging.github.io/Booking-Yukk-/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Portal Mitra (B2B)</a>
+        <a href="https://wa.me/6285793830821" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-semibold">WA: +62 857-9383-0821</a>
       </div>
     </div>
   </footer>
@@ -793,20 +795,20 @@
   <!-- =====================================================================
        MODAL: SIMULASI BOOKING MANDIRI 3-LANGKAH (MOD-02)
        ===================================================================== -->
-  <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+  <div id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
     <div class="bg-white rounded-3xl max-w-lg w-full shadow-2xl overflow-hidden animate-in fade-in zoom-in-95 duration-200">
       <div class="bg-gradient-to-r from-blue-600 to-indigo-700 px-6 py-5 text-white flex items-center justify-between">
         <div>
           <span class="text-[11px] font-bold uppercase tracking-wider text-blue-200">MOD-02 • Mesin Booking Tanpa Akun</span>
-          <h3 class="font-extrabold text-lg">Simulasi Reservasi Layanan</h3>
+          <h3 id="bookingModalTitle" class="font-extrabold text-lg">Simulasi Reservasi Layanan</h3>
         </div>
-        <button onclick="closeBookingModal()" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center text-white transition">
+        <button type="button" id="closeBookingModalBtn" aria-label="Tutup jendela reservasi" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center text-white transition">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
 
       <!-- Step 1 & 2 Form -->
-      <form id="customerBookingForm" onsubmit="generateBookingTicket(event)" class="p-6 space-y-4">
+      <form id="customerBookingForm" class="p-6 space-y-4">
         <div class="bg-blue-50 border border-blue-100 rounded-xl p-3.5">
           <div class="flex items-center justify-between">
             <span id="modalServiceCode" class="font-mono text-xs font-bold text-blue-700 bg-blue-100 px-2 py-0.5 rounded">BRB-01</span>
@@ -826,11 +828,11 @@
 
         <div class="grid grid-cols-2 gap-3">
           <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Tanggal Kunjungan</label>
+            <label for="bookDate" class="block text-xs font-bold text-slate-700 mb-1">Tanggal Kunjungan</label>
             <input type="date" id="bookDate" required class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
           </div>
           <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Pilih Slot Jam</label>
+            <label for="bookTime" class="block text-xs font-bold text-slate-700 mb-1">Pilih Slot Jam</label>
             <select id="bookTime" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
               <option value="09:00 WIB">09:00 WIB (Tersedia)</option>
               <option value="10:30 WIB">10:30 WIB (Tersedia)</option>
@@ -843,12 +845,12 @@
 
         <div class="grid grid-cols-2 gap-3">
           <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Nama Pemesan</label>
-            <input type="text" id="custName" required placeholder="Nama Anda" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+            <label for="custName" class="block text-xs font-bold text-slate-700 mb-1">Nama Pemesan</label>
+            <input type="text" id="custName" required maxlength="80" autocomplete="name" placeholder="Nama Anda" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
           </div>
           <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Nomor WhatsApp</label>
-            <input type="tel" id="custWa" required placeholder="08xxxxxxxxxx" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+            <label for="custWa" class="block text-xs font-bold text-slate-700 mb-1">Nomor WhatsApp</label>
+            <input type="tel" id="custWa" required maxlength="20" inputmode="tel" autocomplete="tel" pattern="^(?:\+?62|0)8[1-9][0-9]{6,11}$" title="Masukkan nomor WhatsApp aktif diawali 08 atau +628" placeholder="08xxxxxxxxxx" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
           </div>
         </div>
 
@@ -871,10 +873,10 @@
         </div>
 
         <div class="flex gap-2.5">
-          <button onclick="resetBookingModal()" class="w-1/2 py-2.5 px-4 rounded-xl border border-slate-200 text-slate-700 font-bold text-xs hover:bg-slate-50 transition">
+          <button type="button" id="resetBookingModalBtn" class="w-1/2 py-2.5 px-4 rounded-xl border border-slate-200 text-slate-700 font-bold text-xs hover:bg-slate-50 transition">
             Ulangi Simulasi
           </button>
-          <a id="sendBookingWaBtn" href="#" target="_blank" class="w-1/2 py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+          <a id="sendBookingWaBtn" target="_blank" rel="noopener noreferrer" class="w-1/2 py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
             <i data-lucide="message-circle" class="w-4 h-4"></i> Kirim ke WA
           </a>
         </div>
