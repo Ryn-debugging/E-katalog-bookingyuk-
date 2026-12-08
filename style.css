@@ -1,134 +1,140 @@
-:root {
-  --brand: #7c3aed;
-  --brand-2: #c026d3;
-  --cream: #faf7f2;
-  --ink: #1c1917;
-}
-
 body {
-  font-family: 'Outfit', sans-serif;
-  letter-spacing: -0.005em;
-  background-color: var(--cream);
-  background-image:
-    radial-gradient(60rem 30rem at 85% -5%, rgba(192, 38, 211, 0.08), transparent 60%),
-    radial-gradient(50rem 28rem at -5% 20%, rgba(124, 58, 237, 0.08), transparent 60%);
-  background-attachment: fixed;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.6;
 }
 
-/* Judul lebih tegas */
-h1, h2, h3 {
-  letter-spacing: -0.02em;
+/* Judul bagian */
+.cat-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0f172a;
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+}
+.cat-title span {
+  color: #1d4ed8;
+  font-size: 1rem;
+  font-family: ui-monospace, monospace;
+}
+.cat-note {
+  color: #64748b;
+  font-size: .9rem;
+  margin: .4rem 0 1.5rem;
 }
 
-/* Kartu: sudut lebih bulat, bayangan lembut, efek angkat saat hover */
-main .bg-white.rounded-2xl,
-main .bg-white.rounded-3xl {
-  border-color: rgba(124, 58, 237, 0.10);
-  box-shadow: 0 1px 2px rgba(28, 25, 23, 0.04), 0 8px 24px -12px rgba(124, 58, 237, 0.15);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+/* Tabel harga */
+.cat-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9rem;
+}
+.cat-table th {
+  text-align: left;
+  font-size: .7rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: #64748b;
+  padding: .5rem .75rem;
+  border-bottom: 2px solid #0f172a;
+}
+.cat-table td {
+  padding: .9rem .75rem;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+.cat-table small { color: #64748b; font-size: .8rem; }
+.tag {
+  display: inline-block;
+  font-size: .65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: #dbeafe;
+  color: #1d4ed8;
+  padding: .1rem .4rem;
 }
 
-main .bg-white.rounded-2xl:hover {
-  transform: translateY(-4px);
-  border-color: rgba(192, 38, 211, 0.35);
-  box-shadow: 0 2px 4px rgba(28, 25, 23, 0.05), 0 18px 36px -14px rgba(124, 58, 237, 0.30);
+/* Tombol kecil */
+.btn-sm {
+  display: inline-block;
+  font-size: .75rem;
+  font-weight: 700;
+  padding: .4rem .9rem;
+  border: 1px solid #1d4ed8;
+  color: #1d4ed8;
+  background: #fff;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn-sm:hover { background: #1d4ed8; color: #fff; }
+
+/* Form */
+.lbl { display: block; font-size: .8rem; font-weight: 700; margin-bottom: .3rem; color: #0f172a; }
+.inp {
+  width: 100%;
+  padding: .6rem .75rem;
+  border: 1px solid #cbd5e1;
+  font-size: .9rem;
+  background: #fff;
+}
+.inp:focus { outline: 2px solid #2563eb; outline-offset: -1px; }
+.opt {
+  padding: .6rem .7rem;
+  border: 1px solid #cbd5e1;
+  font-size: .78rem;
+  font-weight: 700;
+  color: #475569;
+  text-align: center;
+  height: 100%;
+}
+.peer:checked + .opt {
+  border-color: #1d4ed8;
+  background: #eff6ff;
+  color: #1d4ed8;
 }
 
-/* Jangan ikut terangkat: panel form besar & ringkasan order */
-#sec-05 .bg-white.rounded-3xl:hover,
-#sec-05 .sticky:hover {
-  transform: none;
+/* Filter: sudut tegas */
+.filter-btn { border-radius: 0; }
+
+/* Daftar layanan (dirender script.js sebagai kartu → diubah jadi baris daftar harga) */
+#servicesGrid { display: block !important; border-top: 2px solid #0f172a; }
+#servicesGrid > div:not(.col-span-full) {
+  display: grid !important;
+  grid-template-columns: 1fr auto;
+  gap: .25rem 1.5rem;
+  align-items: center;
+  background: transparent !important;
+  border: 0 !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: .85rem 0 !important;
+}
+#servicesGrid > div > div:first-child > div { margin-bottom: .2rem !important; justify-content: flex-start !important; }
+#servicesGrid > div > div:first-child h3 { font-size: .95rem; font-weight: 700; }
+#servicesGrid > div > div:last-child {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+#servicesGrid > div > div:last-child > div { margin: 0 !important; gap: 1rem; }
+#servicesGrid > div > div:last-child > button {
+  width: auto !important;
+  border-radius: 0 !important;
+  border: 1px solid #1d4ed8;
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  #servicesGrid > div:not(.col-span-full) { grid-template-columns: 1fr; }
 }
 
-/* Tombol: bentuk pil dengan gradien pada tombol utama */
-button,
-a.rounded-xl,
-a.rounded-lg {
-  transition: transform 0.15s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
-}
+/* Ringkasan order & modal: tanpa sudut membulat */
+#bookingModal * { border-radius: 0 !important; }
 
-button:active {
-  transform: scale(0.97);
-}
-
-.bg-blue-600:not(.hover\:bg-blue-600) {
-  background-image: linear-gradient(135deg, var(--brand), var(--brand-2));
-}
-
-.filter-btn {
-  border-radius: 9999px !important;
-}
-
-/* Header & navigasi */
-header.sticky {
-  background: rgba(250, 247, 242, 0.85) !important;
-  border-bottom-color: rgba(124, 58, 237, 0.12);
-}
-
-/* Hero: gradien gelap ungu-plum */
-#top {
-  background: linear-gradient(135deg, #1c1033 0%, #3b0764 55%, #1c1033 100%) !important;
-}
-
-/* Input & form */
-input[type="text"],
-input[type="tel"],
-input[type="date"],
-select,
-textarea {
-  background-color: #fffdfa;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-input:focus,
-select:focus,
-textarea:focus {
-  border-color: var(--brand) !important;
-  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.15);
-}
-
-/* Modal booking */
-#bookingModal {
-  background: rgba(28, 16, 51, 0.65);
-}
-
-#bookingModal > div {
-  animation: modalPop 0.25s ease both;
-}
-
-@keyframes modalPop {
-  from { opacity: 0; transform: translateY(12px) scale(0.96); }
-  to   { opacity: 1; transform: translateY(0) scale(1); }
-}
-
-/* Footer */
-footer {
-  background: #150d26 !important;
-}
-
-/* Scrollbar */
-::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background: #f3eefb;
-}
-
-::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #a78bfa, #e879f9);
-  border-radius: 6px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #7c3aed, #c026d3);
-}
-
-/* Hormati pengguna yang mematikan animasi */
-@media (prefers-reduced-motion: reduce) {
-  * {
-    transition: none !important;
-    animation: none !important;
-  }
+/* Cetak */
+@media print {
+  header, #categoryTabs, #serviceSearch, #sec-05, #bookingModal, .btn-sm, [data-open-booking] { display: none !important; }
 }
